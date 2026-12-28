@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.MovieHub" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#0E0E10</item>
+    </style>
+</resources>
