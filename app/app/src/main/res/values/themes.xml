@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.MovieHub" parent="Theme.Material3.Dark.NoActionBar">
+    <style name="Theme.MovieHub" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowBackground">#0E0E10</item>
     </style>
 </resources>
