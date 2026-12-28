@@ -7,7 +7,7 @@
     <application
         android:allowBackup="false"
         android:label="MovieHub"
-        android:theme="@style/Theme.Material3.Dark.NoActionBar"
+        android:theme="@style/Theme.MovieHub"
         android:usesCleartextTraffic="true">
 
         <activity
