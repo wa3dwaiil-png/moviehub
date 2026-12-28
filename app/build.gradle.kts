@@ -6,8 +6,7 @@ plugins {
 android {
     namespace = "com.cyber7.moviehub"
     compileSdk = 34
-    sourceSets["main"].manifest.srcFile("../app/src/main/AndroidManifest.xml")
-
+    sourceSets["main"].manifest.srcFile("app/src/main/AndroidManifest.xml")
     defaultConfig {
         applicationId = "com.cyber7.moviehub"
         minSdk = 24
