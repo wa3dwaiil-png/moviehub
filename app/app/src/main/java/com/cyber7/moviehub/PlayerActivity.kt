@@ -6,7 +6,7 @@ import android.os.Bundle
 import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.Spinner
-import android.widget.Toast
+import android.app.Activity
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.cyber7.moviehub.data.Movie
@@ -19,7 +19,7 @@ import com.google.android.exoplayer2.MimeTypes
 import com.google.android.exoplayer2.ui.PlayerView
 import kotlinx.coroutines.launch
 
-class PlayerActivity : AppCompatActivity() {
+class PlayerActivity : Activity() {
 
     private lateinit var player: ExoPlayer
     private lateinit var playerView: PlayerView
